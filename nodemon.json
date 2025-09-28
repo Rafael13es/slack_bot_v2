@@ -1,0 +1,35 @@
+{
+  "restartable": "rs",
+  "verbose": true,
+  "script": "./src/index.js",
+  "execMap": {
+    "js": "node"
+  },
+  "ignore": [
+    "_includes",
+    "_layouts",
+    "public",
+    "test",
+    ".git",
+    "node_modules"
+  ],
+  "nodeArgs": [
+    "--inspect"
+  ],
+  "watch": [
+    "./"
+  ],
+  "env": {
+    "NODE_ENV": "local",
+    "LOG_LEVEL": "info",
+    "SLACK_BOT_TOKEN": "Slack Bot Token",
+    "SLACK_SIGNING_SECRET": "Slack Signing Secret",
+    "SLACK_APP_TOKEN": "Slack App Token",
+    "PORT": 3000
+  },
+  "tasks": [
+    "lint:server"
+  ],
+  "ext": "js json jade",
+  "exec": ""
+}
